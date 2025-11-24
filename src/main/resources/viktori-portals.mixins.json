@@ -1,0 +1,15 @@
+{
+  "required": true,
+  "package": "pl.viktori.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": [
+    "SignUpdateMixin",
+    "WarpedPlateMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  },
+  "overwrites": {
+    "requireAnnotations": true
+	}
+}
